@@ -10,46 +10,39 @@ I enjoy turning ideas into practical applications, exploring different areas of 
 
 ---
 
+
 ## 🚀 Technical Skills
 
-### Programming Languages
-- Java
-- Python
-- JavaScript
-- TypeScript
-- PHP
-- C
-- Dart
-- PL/SQL
 
-### Web Development
-- Angular
-- HTML5 & CSS3
-- Bootstrap
-- Spring Boot
-- Symfony
-
-
-### Mobile Development
-- Flutter
-
-
-### Databases
-- PostgreSQL
-- Oracle SQL
-- MongoDB
-
-### Tools & Methodologies
-- Git & GitHub
-- Postman
-- Docker
-- UML
-- VS Code
-- IntelliJ IDEA
-- Android Studio
-- Agile methodologies: Scrum, Kanban, and Scrumban
-
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Programming Languages</h3>
+      Java · Python · JavaScript · TypeScript · PHP · C · Dart · PL/SQL
+    </td>
+    <td width="50%" valign="top">
+      <h3>Web Development</h3>
+      Angular · HTML5 & CSS3 · Bootstrap · Spring Boot · Symfony
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Mobile Development</h3>
+      Flutter
+    </td>
+    <td width="50%" valign="top">
+      <h3>Databases</h3>
+      PostgreSQL · Oracle SQL · MongoDB
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>Tools & Methodologies</h3>
+      Git & GitHub · Postman · Docker · UML · VS Code · IntelliJ IDEA · Android Studio · Scrum · Kanban · Scrumban
+    </td>
+  </tr>
+</table>
+<br>
 
 ## 💻 Featured Projects
 
@@ -84,29 +77,11 @@ A web application for exploring and managing archaeological sites.
 
 ---
 
-## 💼 Professional Experience
+## 💼 Experience
 
-### Bassetti Group Tunisia
-**Perfectionnement Internship | January – February 2026**
-
-- Worked on an Angular application for technical data management.
-- Explored and worked within an existing codebase.
-- Contributed to interface improvements and application features using Angular Material.
-
-### The Dot
-**Summer Internship | July – August 2026**
-
-- Prepared and organized company information materials.
-- Researched communication campaigns and advertising examples.
-- Assisted with basic application testing and documentation.
-
-### Banque de Tunisie
-**Introductory Internship | January – February 2025**
-
-- Developped a client management application.
-- Worked on features for adding, editing, and tracking client information.
-
-**Technologies:** ASP.NET Core MVC, Bootstrap, SQL Server.
+- **Bassetti Group Tunisia** – Internship
+- **Banque de Tunisie** – Introductory Internship
+- **The Dot** – Summer Internship
 
 ---
 
