@@ -103,7 +103,7 @@ A web application for exploring and managing archaeological sites.
 ### Banque de Tunisie
 **Introductory Internship | January – February 2025**
 
-- Contributed to a client management application.
+- Developped a client management application.
 - Worked on features for adding, editing, and tracking client information.
 
 **Technologies:** ASP.NET Core MVC, Bootstrap, SQL Server.
